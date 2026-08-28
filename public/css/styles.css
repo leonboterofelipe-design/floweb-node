@@ -1,0 +1,67 @@
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#05070F;
+  --bg2:#080B16;
+  --card:#0E1320;
+  --teal:#2BBFB8;
+  --shopify:#8ABF3A;
+  --google:#E94235;
+  --meta:#1877F2;
+  --white:#EDF2FF;
+  --muted:#7A8AA0;
+  --dimmer:#2E3D52;
+  --border:rgba(255,255,255,0.07);
+  --border-teal:rgba(43,191,184,0.22);
+  --border-shopify:rgba(138,191,58,0.22);
+  --radius:12px;
+  --radius-sm:8px;
+  --glow-teal:0 0 20px rgba(43,191,184,.45);
+  --glow-shopify:0 0 20px rgba(138,191,58,.4);
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--white);font-size:16px;line-height:1.65;overflow-x:hidden}
+
+.container{max-width:1100px;margin:0 auto;padding:0 5%;position:relative;z-index:2}
+.section{padding:100px 0}
+.text-center{text-align:center}
+
+.badge{display:inline-flex;align-items:center;gap:6px;padding:5px 14px;border-radius:20px;font-size:.68rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-family:'JetBrains Mono',monospace}
+.badge-teal{background:rgba(43,191,184,.1);color:var(--teal);border:1px solid var(--border-teal)}
+.badge-shopify{background:rgba(138,191,58,.12);color:var(--shopify);border:1px solid var(--border-shopify)}
+
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 30px;border-radius:var(--radius-sm);font-weight:700;text-decoration:none;border:none;transition:all .25s ease;cursor:pointer;white-space:nowrap}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:var(--glow-teal)}
+.btn-shopify{background:var(--shopify);color:#fff;box-shadow:var(--glow-shopify);font-weight:800}
+.btn-ghost{background:transparent;color:var(--white);border:1.5px solid var(--border)}
+
+.navbar{position:sticky;top:0;z-index:200;background:rgba(5,7,15,.88);backdrop-filter:blur(24px);border-bottom:1px solid var(--border)}
+.nav-container{display:flex;align-items:center;justify-content:space-between;height:66px;gap:20px}
+.logo{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--white);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo-icon{width:36px;height:36px;border-radius:8px;overflow:hidden;border:1px solid rgba(138,191,58,.3)}
+.logo-icon img{width:100%;height:100%;object-fit:cover;display:block}
+.logo em{color:var(--teal);font-style:normal}
+.shopify-partner-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;background:rgba(138,191,58,.08);border:1px solid var(--border-shopify);border-radius:20px;font-size:.68rem;font-weight:700;color:var(--shopify);font-family:'JetBrains Mono',monospace}
+.shopify-dot{width:6px;height:6px;border-radius:50%;background:var(--shopify);box-shadow:0 0 6px var(--shopify)}
+.nav-links{display:flex;list-style:none;gap:4px}
+.nav-links a{padding:8px 14px;color:var(--muted);text-decoration:none;font-size:.87rem;font-weight:500}
+
+.hero{padding:120px 0 130px;position:relative}
+.hero h1{font-family:'Syne',sans-serif;font-size:clamp(2.8rem,6.5vw,5.5rem);font-weight:800;line-height:1.05;margin-bottom:24px;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero h1 .sh{font-style:normal;color:var(--shopify)}
+.hero-subtitle{font-size:1.08rem;color:var(--muted);max-width:560px;margin:0 0 48px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+
+.faq-grid{display:flex;flex-direction:column;gap:12px;max-width:800px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px 28px}
+.faq-item h3{font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;margin-bottom:10px}
+.faq-item p{font-size:.88rem;color:var(--muted)}
+
+.footer-bar{border-top:1px solid var(--border);padding:26px 0}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.footer-logo{font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:800;color:var(--dimmer)}
+.footer-logo em{color:var(--teal);font-style:normal}
+.footer-copy{font-size:.73rem;color:var(--dimmer)}
+
+.wa-float{position:fixed;top:90px;right:28px;z-index:1000;display:flex;align-items:center;gap:10px;padding:13px 22px;background:#25D366;color:#fff;border-radius:40px;font-weight:700;font-size:.88rem;text-decoration:none;box-shadow:0 0 24px rgba(37,211,102,.5)}
+.wa-float svg{width:20px;height:20px}
